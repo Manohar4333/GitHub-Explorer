@@ -1,0 +1,138 @@
+*{
+  margin:0;
+  padding: 0;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  /* height: 100vh; */
+  color: white;
+  font-size: calc(10px +2vmin);
+  text-align: center;
+}
+
+
+@keyframes gradientBG{
+  0%{
+    background-position: 0% 50%;
+
+  }
+  50%{
+    background-position: 100% 50%;
+  }
+  100%{
+    background-position: 0% 50%;
+  }
+}
+
+.formCard{
+  display: flex;
+  flex-direction: column;
+  /* width: 80%; */
+  align-items: center;
+
+}
+
+.formCard input{
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  background-color: rgba(255,255,255,.1);
+  outline: none;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 8px;
+  color: white;
+  box-shadow: 0 0 6px rgba(0,0,0, 0.2);
+  min-width: 520px;
+}
+
+input ::placeholder{
+  color: white;
+}
+.heading{
+  margin: 20px;
+}
+
+.formCard button{
+  width: 200px;
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  background-color: rgba(255,255,255, .4);
+  outline: none;
+  border-radius: 8px;
+  padding: 10px;
+  margin: 5px;
+  color: white;
+  box-shadow: 0 0 6px rgba(0,0,0, 0.2);
+  font-size: 18px;
+}
+
+.userDetailCard{
+  display: flex;
+  margin: 10px;
+  margin-bottom: 30px;
+  padding: 1rem;
+  background: rgba(255,255,255, .2);
+  box-shadow: 0 8px 0 rgba(31, 38, 136, .36);
+  backdrop-filter: blur(20px) ;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+
+}
+
+.userDetailBody{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+
+}
+.userDetailBody p{
+  margin: 0;
+}
+
+.userDetailBody .name{
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.follow{
+  display: flex;
+  gap: 16px;
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.prof{
+  margin-top: 8px;
+  font-size: 18px;
+}
+
+.username{
+  font-size: 16px;
+}
+
+.userImage img{
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  background-color: rgba(255, 255, 255, 0.6);
+}
+
+.reposContainer{
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+}
+.repos{
+  margin: 10px;
+  margin-top: 4px;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.18);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
